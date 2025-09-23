@@ -1,6 +1,28 @@
+<<<<<<< HEAD
 import 'package:flutter/material.dart';
 
 void main() {
+=======
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/material.dart';
+//import 'package:foodgo/view/addproduct_screen.dart';
+import 'package:foodgo/view/home_screen.dart';
+//import 'package:foodgo/view/profile_screen.dart';
+//import 'package:foodgo/view/profile_screen.dart';
+//import 'package:foodgo/view/splash_screen.dart';
+// import 'package:foodgo/view/login_screen.dart';
+// import 'package:foodgo/view/login_screen.dart';
+// import 'package:foodgo/view/signup_screen.dart';
+// import 'package:foodgo/view/splash_screen.dart';
+// import 'package:foodgo/view/signup_screens.dart';
+import 'package:get/get.dart';
+
+import 'firebase_options.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+>>>>>>> fb9ae11d1813a77e46b66ae217a1a0925c6a41a6
   runApp(const MyApp());
 }
 
@@ -10,6 +32,7 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(
@@ -120,3 +143,17 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 }
+=======
+    return GetMaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'FoodGo',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+      ),
+      home: HomeScreen(),
+      //home: ProfileScreen(),
+      
+    );
+  }
+}
+>>>>>>> fb9ae11d1813a77e46b66ae217a1a0925c6a41a6

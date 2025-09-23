@@ -3,6 +3,12 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+<<<<<<< HEAD
+=======
+  cloud_firestore
+  firebase_auth
+  firebase_core
+>>>>>>> fb9ae11d1813a77e46b66ae217a1a0925c6a41a6
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

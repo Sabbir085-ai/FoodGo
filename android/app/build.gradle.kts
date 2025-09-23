@@ -1,5 +1,11 @@
 plugins {
     id("com.android.application")
+<<<<<<< HEAD
+=======
+    // START: FlutterFire Configuration
+    id("com.google.gms.google-services")
+    // END: FlutterFire Configuration
+>>>>>>> fb9ae11d1813a77e46b66ae217a1a0925c6a41a6
     id("kotlin-android")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
@@ -8,7 +14,11 @@ plugins {
 android {
     namespace = "com.example.foodgo"
     compileSdk = flutter.compileSdkVersion
+<<<<<<< HEAD
     ndkVersion = flutter.ndkVersion
+=======
+    ndkVersion = flutter."27.3.13750724"
+>>>>>>> fb9ae11d1813a77e46b66ae217a1a0925c6a41a6
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
